@@ -84,25 +84,3 @@ The network was verified using the following tests:
 
 4. **IPsec VPN Tunnel:** Verified encrypted traffic and active security associations using `show crypto isakmp sa` and `show crypto ipsec sa`.
 
-## 🚀 Getting Started
-
-1. Clone this repository:
-
-   ```
-   git clone https://github.com/your-username/your-repo-name.git
-   
-   ```
-
-2. Open the simulation file (e.g., `topology.pkt`) in your preferred network simulator.
-
-3. Allow a few moments for routing tables, DHCP pools, and wireless associations to converge.
-
-4. Test connectivity using the verification commands listed above.
-
-## 👤 Author
-
-**Your Name**
-
-* GitHub: [@your-username](https://github.com/your-username)
-
-* LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
